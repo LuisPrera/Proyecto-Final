@@ -1,0 +1,126 @@
+EJEMPLOS PARA LA CAJA DE ENTRADA
+Copiar cada bloque (sin el titulo) en "Código fuente" y presionar "Generar código".
+Cada asignación termina en ; y las condiciones van entre paréntesis.
+
+
+=== 1. Aritmética con paréntesis y negativo ===
+a = 4;
+b = 6;
+c = 9;
+d = 4;
+x = -a + b * (c - d);
+
+Resultado esperado: x = 26
+
+
+=== 2. If-Else ===
+a = 3;
+b = 7;
+if (a < b) {
+    x = a + b * 2;
+} else {
+    x = a - b;
+}
+
+Resultado esperado: x = 17
+
+
+=== 3. While ===
+i = 0;
+suma = 0;
+while (i < 10) {
+    suma = suma + i;
+    i = i + 1;
+}
+
+Resultado esperado: suma = 45, i = 10
+
+
+=== 4. Do-While ===
+i = 1;
+f = 1;
+do {
+    f = f * i;
+    i = i + 1;
+} while (i <= 5);
+
+Resultado esperado: f = 120, i = 6
+
+
+=== 5. Operadores lógicos (and, or, not) ===
+a = 5;
+b = 8;
+c = 0;
+if (a < b and not (c == 1) or a >= 100) {
+    c = 1;
+} else {
+    c = 2;
+}
+
+Resultado esperado: c = 1
+
+
+=== 6. Cortocircuito con && y || ===
+a = 2;
+b = 9;
+c = 4;
+d = 1;
+if (a < b && c < d) {
+    x = 1;
+} else {
+    x = 0;
+}
+if (a < b || c < d) {
+    y = 1;
+} else {
+    y = 0;
+}
+
+Resultado esperado: x = 0, y = 1
+
+
+=== 7. Suma de pares e impares (while con if-else adentro) ===
+n = 10;
+i = 1;
+pares = 0;
+impares = 0;
+while (i <= n) {
+    if (i % 2 == 0) {
+        pares = pares + i;
+    } else {
+        impares = impares + i;
+    }
+    i = i + 1;
+}
+
+Resultado esperado: pares = 30, impares = 25
+
+
+=== 8. Programa completo (if-else, while y do-while juntos) ===
+a = 10;
+b = 3;
+c = (a + b) * 2 - 4 / 2;
+
+if (a > b and not (c < 5)) {
+    x = a + b;
+} else {
+    x = a - b;
+}
+
+while (a > 0 or b < 10) {
+    a = a - 1;
+    b = b + 1;
+}
+
+do {
+    c = c - 1;
+} while (c > 0 and not (a == 3));
+
+Resultado esperado: a = 0, b = 13, c = 0.0, x = 13
+
+
+=== 9. Para mostrar un ERROR (se marca una línea en rojo) ===
+x = 5
+y = x + 2;
+
+Error esperado: sintáctico, falta el ; al final de la línea 1 (el programa lo detecta al llegar a la línea 2 y la marca en rojo)
